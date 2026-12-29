@@ -12,6 +12,10 @@ Sweep `FP32` / `FP16` / `INT8`, measure real accuracy & latency trade-offs, insp
 
 </div>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/yashmehla/crushml/main/docs/studio.jpg" alt="crushml Quantization & Edge Deployment Studio" width="100%" />
+</p>
+
 ---
 
 ## Why `crushml`?
