@@ -9,6 +9,8 @@ Sweep `FP32` / `FP16` / `INT8`, measure real accuracy & latency trade-offs, insp
 [![PyPI version](https://img.shields.io/pypi/v/crushml.svg)](https://pypi.org/project/crushml/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Good First Issues](https://img.shields.io/github/issues/yashmehla/crushml/good%20first%20issue?label=good%20first%20issues&color=7057ff)](https://github.com/yashmehla/crushml/labels/good%20first%20issue)
+[![Help Wanted](https://img.shields.io/github/issues/yashmehla/crushml/help%20wanted?label=help%20wanted&color=008672)](https://github.com/yashmehla/crushml/labels/help%20wanted)
 
 </div>
 
@@ -100,6 +102,14 @@ ruff check src tests
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting issues and pull requests.
+
+## Contributing & Roadmap (`v0.2.0`)
+
+Pull requests are very welcome! Check out our open contributor-friendly issues:
+
+- [`good first issue`](https://github.com/yashmehla/crushml/labels/good%20first%20issue) — newcomer-friendly tasks (e.g., `--json` CI output, table-to-Pareto hover sync)
+- [`help wanted`](https://github.com/yashmehla/crushml/labels/help%20wanted) — `v0.2.0` features (real `--val` ONNX evaluation, `FP16` + Static `INT8` calibration, `.pkl` → `.onnx` export)
+- [GitHub Discussions](https://github.com/yashmehla/crushml/discussions) — ideas, feedback, and Q&A
 
 ---
 
